@@ -1,0 +1,11 @@
+version: 0.0
+Resources:
+- TargetService:
+    Type: AWS::ECS::Service
+    Properties:
+      TaskDefinition: "arn:aws:ecs:ap-south-1:381492207510:task-definition/node_ecr_task_def:3"
+      LoadBalancerInfo:
+        ContainerName: "node_api_container"
+        ContainerPort: 8000
+      Service: "node_ecr_task_def-service-fk3age03"
+      Cluster: "node_ecr"
