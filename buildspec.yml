@@ -9,10 +9,10 @@ phases:
     commands:
       - echo Build started on `date`
       - echo Building the Docker image...
-      - docker build -t node .
-      - docker tag node:latest 381492207510.dkr.ecr.ap-south-1.amazonaws.com/node:latest
+      - docker build -t node_ecr .
+      - docker tag node_ecr:latest 381492207510.dkr.ecr.ap-south-1.amazonaws.com/node_ecr:latest
   post_build:
     commands:
       - echo Build completed on `date`
       - echo Pushing the Docker image...
-      - docker push 381492207510.dkr.ecr.ap-south-1.amazonaws.com/node:latest
+      - docker push 381492207510.dkr.ecr.ap-south-1.amazonaws.com/node_ecr:latest
