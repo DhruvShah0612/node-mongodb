@@ -59,6 +59,7 @@ npm -v
 git clone https://github.com/DhruvShah0612/node-mongodb.git
 cd node-mongodb
 npm install
+npm audit fix
 ```
 
 ---
